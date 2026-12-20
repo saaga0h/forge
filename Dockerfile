@@ -1,5 +1,5 @@
 # Build stage
-FROM golang:1.26-alpine@sha256:f85330846cde1e57ca9ec309382da3b8e6ae3ab943d2739500e08c86393a21b1 AS builder
+FROM golang:1.26-alpine@sha256:4d2cf55d41880773be5cf6ad35fbdd53d3555d44e476a7892594482eac973bbe AS builder
 
 # Install build dependencies
 RUN apk add --no-cache git make ca-certificates tzdata
